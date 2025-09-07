@@ -1,0 +1,28 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1757230663.555][INFO]: [63429ab98920d76e05bea097f33ceda8] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1757230664.103][INFO]: [63429ab98920d76e05bea097f33ceda8] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"140.0.7339.80\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"140.0.7339.80 (670b6f192f4668d2ac2c06bd77ec3e4eeda7d648-refs/branch-heads/7339_41@{#3})\",\n         \"userDataDir\": \"C:\\\\Users\\\\NAVEEN~1\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir8316_1613964604\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:53187\"\n      },\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"webauthn:virtualAuthenticators\": true\n   },\n   \"sessionId\": \"63429ab98920d76e05bea097f33ceda8\"\n}\n"
+        },
+        {
+            "COMMAND": "[1757230664.223][INFO]: [63429ab98920d76e05bea097f33ceda8] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1757230664.251][INFO]: [63429ab98920d76e05bea097f33ceda8] RESPONSE MaximizeWindow {\n   \"height\": 768,\n   \"width\": 1296,\n   \"x\": -8,\n   \"y\": -8\n}\n"
+        },
+        {
+            "COMMAND": "[1757230664.261][INFO]: [63429ab98920d76e05bea097f33ceda8] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1757230664.271][INFO]: [63429ab98920d76e05bea097f33ceda8] RESPONSE GetUrl \"data:,\"\n"
+        },
+        {
+            "COMMAND": "[1757230664.275][INFO]: [63429ab98920d76e05bea097f33ceda8] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n}\n",
+            "RESPONSE": "[1757230665.595][INFO]: [63429ab98920d76e05bea097f33ceda8] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1757230665.600][INFO]: [63429ab98920d76e05bea097f33ceda8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"(//input[@type='text'])[1]\"\n}\n",
+            "RESPONSE": "[1757230665.609][INFO]: [63429ab98920d76e05bea097f33ceda8] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.AB27E719B8CAF0580B5AB036C9E3E4E6.d.3DE2783144E38941FB1983073E09BABF.e.5\"\n}\n"
+        }
+    ]
+}

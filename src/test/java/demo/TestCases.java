@@ -1,6 +1,7 @@
 package demo;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeDriverService;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -22,7 +23,31 @@ public class TestCases {
      * Follow `testCase01` `testCase02`... format or what is provided in instructions
      */
 
-     
+    @Test(description = "Automate Google Forms")
+    public void testcases01() throws InterruptedException{
+            System.out.println("Testcase01: Started");
+            Wrappers w = new Wrappers(driver);
+            w.navigateToForm(driver);
+            w.enterName("CrioLearner");
+            w.automationPracticeTextbox("I want to be the best QA Engineer!");
+            w.selectRadioBtn("3 - 5");
+            w.selectCheckBox("Java");
+            w.selectCheckBox("Selenium");
+            w.selectCheckBox("TestNG");
+            w.selectAddressed("Mr");
+            w.selectDate();
+            w.selectTime();
+            w.submitBtn();
+            WebElement successMsg = driver.findElement(By.xpath("//div[@class='vHW8K']"));
+            String message = successMsg.getText();
+            if(message.equalsIgnoreCase("Thanks for your response, Automation Wizard!")){
+                System.out.println(message);
+            }else{
+                System.out.println("Message isn't displayed correctly");
+            }
+            System.out.println("Testcase01: Ended");
+
+    }   
     /*
      * Do not change the provided methods unless necessary, they will help in automation and assessment
      */
