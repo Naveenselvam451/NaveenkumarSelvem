@@ -35,6 +35,7 @@ public class TestCases {
             w.selectCheckBox("Selenium");
             w.selectCheckBox("TestNG");
             w.selectAddressed("Mr");
+            // enter the Date
             w.selectDate();
             w.selectTime();
             w.submitBtn();
